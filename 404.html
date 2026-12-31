@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Page not found | Mothership Group</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(90% 120% at 50% 0%, rgba(8, 127, 120, 0.35) 0%, rgba(8, 127, 120, 0) 60%),
+        #0b1b25;
+      color: #fff;
+      font-family: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: min(100%, 560px);
+      text-align: center;
+      display: grid;
+      justify-items: center;
+      gap: 18px;
+    }
+    .mark { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35); }
+    .code {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #6ad8c9;
+    }
+    h1 {
+      margin: 0;
+      font-family: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: clamp(2.2rem, 7vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.02;
+    }
+    p { margin: 0; max-width: 42ch; color: rgba(255, 255, 255, 0.76); font-size: 16px; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      margin-top: 8px;
+      padding: 0 26px;
+      border-radius: 9px;
+      background: #fff;
+      color: #14222d;
+      font-weight: 600;
+      font-size: 15.5px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+    a.btn:hover { background: #ebf6f4; }
+    a.btn:active { transform: scale(0.985); }
+    a.btn:focus-visible { outline: 3px solid #6ad8c9; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+      <rect width="40" height="40" rx="11" fill="#087f78"/>
+      <path d="M13 17.5 20 14l7 3.5M13 17.5 20 26l7-8.5" fill="none" stroke="#7fd3c9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="20" cy="12.5" r="4" fill="#fff"/>
+      <circle cx="11.5" cy="18" r="3.2" fill="#cdeee9"/>
+      <circle cx="28.5" cy="18" r="3.2" fill="#cdeee9"/>
+      <path d="M13.5 31a6.5 6.5 0 0 1 13 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+    <p class="code">404</p>
+    <h1>This page isn’t on the route.</h1>
+    <p>The address may be mistyped or the page may have moved. Head back to the homepage to find your way.</p>
+    <a class="btn" href="index.html">Back to Mothership Group</a>
+  </main>
+</body>
+</html>
